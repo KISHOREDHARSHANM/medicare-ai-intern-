@@ -1,0 +1,6 @@
+{
+  "name": "Medicare AI",
+  "description": "Healthcare analytics and risk assessment app for diabetes and heart disease.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

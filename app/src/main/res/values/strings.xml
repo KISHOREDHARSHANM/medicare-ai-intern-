@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Medicare AI</string>
+    <string name="app_tagline">Smarter Health Insights. Better Awareness.</string>
+    <string name="medical_disclaimer">MEDICARE AI provides educational health-risk assessments and is not a substitute for professional medical advice, diagnosis or treatment. Consult a qualified healthcare professional for medical decisions.</string>
+</resources>
